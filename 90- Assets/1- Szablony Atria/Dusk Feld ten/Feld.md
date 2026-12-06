@@ -1,0 +1,1 @@
+>  Mam dla ciebie Przyjacielu ciekawostkę, Końcówka *feld* jest pozostałością gwary gdzie nazwy miasteczek kończyły się na ową końcówkę, teraz to jest bardziej tradycja niż coś co ma większe znaczenie. *~Kartograf* 

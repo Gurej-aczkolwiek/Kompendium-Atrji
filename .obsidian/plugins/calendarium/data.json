@@ -1,0 +1,387 @@
+{
+  "autoParse": false,
+  "calendars": [
+    {
+      "name": "Kalendarz Ogólny",
+      "description": "",
+      "id": "ID_bad9dbdb7b78",
+      "showIntercalarySeparately": true,
+      "static": {
+        "incrementDay": false,
+        "firstWeekDay": 0,
+        "overflow": true,
+        "weekdays": [
+          {
+            "type": "day",
+            "name": "Poniedziałek",
+            "id": "ID_782acb6a58ba"
+          },
+          {
+            "type": "day",
+            "name": "Wtorek",
+            "id": "ID_b8f9092a0a1b"
+          },
+          {
+            "type": "day",
+            "name": "Środa",
+            "id": "ID_980a5b588a18"
+          },
+          {
+            "type": "day",
+            "name": "Czwartek",
+            "id": "ID_580b688a7828"
+          },
+          {
+            "type": "day",
+            "name": "Piątek",
+            "id": "ID_ab78b879e80a"
+          },
+          {
+            "type": "day",
+            "name": "Sobota",
+            "id": "ID_49294a8b09a9"
+          },
+          {
+            "type": "day",
+            "name": "Niedziela",
+            "id": "ID_49b85a6a999a"
+          }
+        ],
+        "months": [
+          {
+            "type": "month",
+            "name": "Praios",
+            "length": 30,
+            "id": "ID_f8cbfab9293a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Rondra",
+            "length": 30,
+            "id": "ID_996ad83a6899",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Ingerimm",
+            "length": 30,
+            "id": "ID_39cada484809",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Boron",
+            "length": 30,
+            "id": "ID_1af8daa929ba",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Hesinde",
+            "length": 30,
+            "id": "ID_397b4b884a0a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Travia",
+            "length": 30,
+            "id": "ID_1bdb6898ab0a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Firun",
+            "length": 30,
+            "id": "ID_cbaa9a896b8b",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Efferd",
+            "length": 30,
+            "id": "ID_59d8da790a3a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Phex",
+            "length": 30,
+            "id": "ID_78e9285a5a69",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Perine",
+            "length": 30,
+            "id": "ID_39687a7b39fa",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Rahja",
+            "length": 30,
+            "id": "ID_88796bbaa828",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Tsa",
+            "length": 30,
+            "id": "ID_d94968585b0a",
+            "interval": 1,
+            "offset": 0
+          }
+        ],
+        "moons": [
+          {
+            "name": "Morbo",
+            "cycle": 12,
+            "offset": 0,
+            "faceColor": "#a8f1ff",
+            "shadowColor": "#000",
+            "id": "ID_ab394b6b5968"
+          }
+        ],
+        "displayMoons": true,
+        "displayDayNumber": false,
+        "leapDays": [],
+        "eras": [],
+        "padMonths": 2,
+        "padDays": 2
+      },
+      "seasonal": {
+        "seasons": [
+          {
+            "id": "ID_583a1aa8aaca",
+            "name": "Lato",
+            "type": "Periodic",
+            "color": "#fbff00",
+            "duration": 90,
+            "peak": 0,
+            "weatherOffset": 56,
+            "weatherPeak": 5,
+            "kind": "Custom",
+            "weather": {
+              "tempRange": [
+                -7,
+                2
+              ],
+              "precipitationChance": 0.5,
+              "precipitationIntensity": 0.375,
+              "cloudy": 0.75,
+              "windy": 0.25
+            }
+          },
+          {
+            "id": "ID_a8494abb3879",
+            "name": "Jesień",
+            "type": "Periodic",
+            "color": "#ff9500",
+            "duration": 90,
+            "peak": 0,
+            "weatherOffset": 56,
+            "weatherPeak": 5,
+            "kind": "None"
+          },
+          {
+            "id": "ID_48a8098aea7a",
+            "name": "Zima",
+            "type": "Periodic",
+            "color": "#2d72fb",
+            "duration": 90,
+            "peak": 0,
+            "weatherOffset": 56,
+            "weatherPeak": 5,
+            "kind": "None"
+          },
+          {
+            "id": "ID_c8caf839c93b",
+            "name": "Wiosna",
+            "type": "Periodic",
+            "color": "#42ff7e",
+            "duration": 90,
+            "peak": 0,
+            "weatherOffset": 56,
+            "weatherPeak": 5,
+            "kind": "None"
+          }
+        ],
+        "offset": 0,
+        "type": "Periodic",
+        "displayColors": true,
+        "interpolateColors": true,
+        "weather": {
+          "enabled": false,
+          "seed": 1056141980,
+          "tempUnits": "Metric",
+          "windUnits": "Metric",
+          "primaryWindDirection": "E",
+          "freezingPoint": 0
+        }
+      },
+      "locations": {
+        "locations": [],
+        "defaultLocation": ""
+      },
+      "current": {
+        "day": 4,
+        "month": 3,
+        "year": 114
+      },
+      "events": [
+        {
+          "name": "Przewrót Arkany",
+          "description": null,
+          "date": {
+            "day": 1,
+            "month": 11,
+            "year": 75
+          },
+          "id": "ID_da688809e8ea",
+          "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Przewrót Arkany.md",
+          "category": "ID_89a978689a7a",
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Range",
+          "end": {
+            "day": 1,
+            "month": 0,
+            "year": 80
+          }
+        },
+        {
+          "name": "Rozpad ByrnGastu",
+          "description": null,
+          "date": {
+            "day": 6,
+            "month": 3,
+            "year": 68
+          },
+          "id": "ID_7a39ab294b0b",
+          "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Rozpad ByrnGastu.md",
+          "category": "ID_899bbaba294a",
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Range",
+          "end": {
+            "day": 12,
+            "month": 9,
+            "year": 68
+          }
+        },
+        {
+          "name": "Wypalenie Osille",
+          "description": null,
+          "date": {
+            "day": 3,
+            "month": 9,
+            "year": 55
+          },
+          "id": "ID_8bcbc9ba1908",
+          "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Wypalenie Osille.md",
+          "category": "ID_ca6979696abb",
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Range",
+          "end": {
+            "day": 7,
+            "month": 10,
+            "year": 55
+          }
+        },
+        {
+          "name": "Zapadnięcie Uspor",
+          "description": null,
+          "date": {
+            "day": 13,
+            "month": 8,
+            "year": 55
+          },
+          "id": "ID_c9894bf838b8",
+          "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Zapadnięcie Uspor.md",
+          "category": "ID_89a978689a7a",
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Range",
+          "end": {
+            "day": 4,
+            "month": 11,
+            "year": 55
+          }
+        }
+      ],
+      "categories": [
+        {
+          "id": "ID_89a978689a7a",
+          "color": "#ff333d",
+          "name": "War"
+        },
+        {
+          "id": "ID_899bbaba294a",
+          "color": "#e345b1",
+          "name": "Konflikt"
+        },
+        {
+          "id": "ID_ca6979696abb",
+          "color": "#afffa3",
+          "name": "Kataklizm"
+        }
+      ],
+      "path": [],
+      "supportInlineEvents": false,
+      "inlineEventTag": "#inline-events",
+      "dateFormat": "DD-MM-YYYY"
+    }
+  ],
+  "configDirectory": null,
+  "dailyNotes": false,
+  "dateFormat": "YYYY-MM-DD",
+  "eventPreview": false,
+  "exit": {
+    "saving": false,
+    "event": false,
+    "calendar": false,
+    "savingEvent": false
+  },
+  "eventFrontmatter": false,
+  "parseDates": false,
+  "version": {
+    "major": 2,
+    "minor": 1,
+    "patch": 0,
+    "beta": null
+  },
+  "debug": false,
+  "askedToMoveFC": false,
+  "askedAboutSync": true,
+  "syncBehavior": "Never",
+  "inlineEventsTag": null,
+  "paths": [
+    [
+      "/",
+      "DEFAULT"
+    ]
+  ],
+  "defaultCalendar": "ID_bad9dbdb7b78"
+}

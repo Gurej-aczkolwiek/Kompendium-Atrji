@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"a772571d4fbdd855","type":"file","file":"Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin Origin.png","x":-1040,"y":200,"width":400,"height":400},
+		{"id":"9fa5a27f9c3c87b7","type":"text","text":"## [[Wypalenie Osille]]","x":-560,"y":200,"width":480,"height":50},
+		{"id":"db6e3a43fce99876","type":"text","text":"## [[Zapadnięcie Uspor]]","x":-560,"y":540,"width":480,"height":60},
+		{"id":"89bb945fb898c665","type":"file","file":"Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin v2.png","x":0,"y":200,"width":400,"height":400},
+		{"id":"6000b27c37ebee71","type":"text","text":"## [[Rozpad ByrnGastu]]","x":480,"y":370,"width":300,"height":60},
+		{"id":"12d1e297a346c79a","x":860,"y":200,"width":400,"height":400,"type":"file","file":"Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin v3.png"},
+		{"id":"04a6aafc9277b14b","type":"text","text":"## [[Przewrót Arkany]]","x":1320,"y":370,"width":280,"height":60},
+		{"id":"2b635ffa08eb99ad","x":1680,"y":200,"width":400,"height":400,"type":"file","file":"Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin v1.png"},
+		{"id":"766d217f37243207","type":"text","text":"# Po Przewrocie Akrkany","x":1680,"y":60,"width":400,"height":60},
+		{"id":"b7b8a2fa07c7428b","type":"text","text":"# Era Kartografa / Aeon Primarius ","x":-1040,"y":80,"width":400,"height":60}
+	],
+	"edges":[
+		{"id":"47c265785047d278","fromNode":"b7b8a2fa07c7428b","fromSide":"bottom","toNode":"a772571d4fbdd855","toSide":"top"},
+		{"id":"9e3383dcd4168cd1","fromNode":"a772571d4fbdd855","fromSide":"right","toNode":"db6e3a43fce99876","toSide":"left"},
+		{"id":"3bc28c2ddd7f1db4","fromNode":"a772571d4fbdd855","fromSide":"right","toNode":"9fa5a27f9c3c87b7","toSide":"left"},
+		{"id":"50e8ff8b33a3da0e","fromNode":"9fa5a27f9c3c87b7","fromSide":"right","toNode":"89bb945fb898c665","toSide":"left"},
+		{"id":"01dc3029675e2237","fromNode":"db6e3a43fce99876","fromSide":"right","toNode":"89bb945fb898c665","toSide":"left"},
+		{"id":"0f1e97560a2c4ea1","fromNode":"89bb945fb898c665","fromSide":"right","toNode":"6000b27c37ebee71","toSide":"left"},
+		{"id":"cb8379428b809d5a","fromNode":"6000b27c37ebee71","fromSide":"right","toNode":"12d1e297a346c79a","toSide":"left"},
+		{"id":"a479085552ee5df1","fromNode":"12d1e297a346c79a","fromSide":"right","toNode":"04a6aafc9277b14b","toSide":"left"},
+		{"id":"434e361bcad9c7b9","fromNode":"04a6aafc9277b14b","fromSide":"right","toNode":"2b635ffa08eb99ad","toSide":"left"},
+		{"id":"85ffd614b86956df","fromNode":"766d217f37243207","fromSide":"bottom","toNode":"2b635ffa08eb99ad","toSide":"top"}
+	]
+}

@@ -1,0 +1,1 @@
+> Mam dla ciebie Przyjacielu ciekawostkę, Końcówka *ten* jest pozostałością gwary gdzie nazwy wsi kończyły się na ową końcówkę, teraz to jest bardziej tradycja niż coś co ma większe znaczenie. *~Kartograf* 

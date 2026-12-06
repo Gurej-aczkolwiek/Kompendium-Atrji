@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"f15ff133af3fedb3","type":"file","file":"90- Assets/1- Szablony Atria/Arkana.md","x":-351,"y":-12,"width":400,"height":400},
+		{"id":"7ba8a2b87518347f","type":"file","file":"90- Assets/1- Szablony Atria/Podpis Kartograf.md","x":89,"y":-12,"width":400,"height":400},
+		{"id":"1c6dcede7385dfc7","type":"file","file":"90- Assets/1- Szablony Atria/Kalendarza Ogólnego.md","x":-351,"y":428,"width":400,"height":400},
+		{"id":"aeec58a53ea0476d","x":529,"y":428,"width":400,"height":400,"type":"file","file":"90- Assets/1- Szablony Atria/Dusk Feld ten/Dusk.md"},
+		{"id":"5a1fce19b8a7854a","x":89,"y":428,"width":400,"height":400,"type":"file","file":"90- Assets/1- Szablony Atria/Dusk Feld ten/Feld.md"},
+		{"id":"21ce6b66a264da39","x":529,"y":-12,"width":400,"height":400,"type":"file","file":"90- Assets/1- Szablony Atria/Dusk Feld ten/Ten.md"}
+	],
+	"edges":[]
+}

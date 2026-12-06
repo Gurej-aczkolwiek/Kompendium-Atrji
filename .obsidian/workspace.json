@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "a5babd1825cef37b",
+    "type": "split",
+    "children": [
+      {
+        "id": "33cf66784b592c53",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a504fe0a2933eb24",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2- Kompendium Świata/4- Miasta/Glamdusk.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Glamdusk"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "34117719fe9fa09a",
+    "type": "split",
+    "children": [
+      {
+        "id": "104ddc1d47e7243b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e6c9901bf6cc30f6",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Podgląd grafu"
+            }
+          },
+          {
+            "id": "23053c304d8e4504",
+            "type": "leaf",
+            "state": {
+              "type": "keep-the-rhythm",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "keep-the-rhythm"
+            }
+          }
+        ]
+      },
+      {
+        "id": "93ae157f39e9803f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bb7ad9f6e9528013",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Pliki"
+            }
+          },
+          {
+            "id": "69ac89cd02344ed4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Wyszukiwarka"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 298.5
+  },
+  "right": {
+    "id": "969300883ecee7ec",
+    "type": "split",
+    "children": [
+      {
+        "id": "f5612286c468f242",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3770efee9e9d1d5f",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {
+                "calendar": "ID_bad9dbdb7b78",
+                "ephemeral": {
+                  "viewState": 1,
+                  "displaying": {
+                    "day": 4,
+                    "month": 3,
+                    "year": 114
+                  },
+                  "displayDayNumber": false,
+                  "displaySeasonColors": true,
+                  "interpolateColors": true,
+                  "displayMoons": true,
+                  "displayWeather": true,
+                  "location": ""
+                },
+                "id": "ID_781a788a7bbb"
+              },
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
+            }
+          },
+          {
+            "id": "118aeb9525e9f370",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2- Kompendium Świata/5- Organizacje/Fatum Stulti.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Konspekt"
+            }
+          }
+        ]
+      },
+      {
+        "id": "cb2c9f975473f244",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58e8c8021b58b693",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM_AGENDA",
+              "state": {
+                "id": "ID_799a0a6aa869",
+                "parent": "ID_4aba59fa3b3a"
+              },
+              "icon": "CALENDARIUM_AGENDA",
+              "title": "Agenda"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 301.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "command-palette:Otwórz paletę poleceń": false,
+      "graph:Otwórz podgląd grafu": false,
+      "canvas:Stwórz nową tablicę": false,
+      "templates:Wstaw szablon": false,
+      "random-note:Otwórz losową notatkę": false,
+      "pexels-banner:🚩 Pixel Banner Menu": false,
+      "keep-the-rhythm:Keep the Rhythm": false,
+      "digitalgarden:Digital Garden Publication Center": false,
+      "calendarium:Open Calendarium": false
+    }
+  },
+  "active": "a504fe0a2933eb24",
+  "lastOpenFiles": [
+    "90- Assets/glamdusk-inland.png",
+    "90- Assets/ganthar-inland.png",
+    "2- Kompendium Świata/2- Kraje/Nornhalm.md",
+    "2- Kompendium Świata/5- Organizacje/Fatum Stulti.md",
+    "2- Kompendium Świata/4- Miasta/Lichtfeld.md",
+    "2- Kompendium Świata/4- Miasta/Glamdusk.md",
+    "2- Kompendium Świata/4- Miasta/Ferdok.md",
+    "2- Kompendium Świata/4- Miasta/Fabelfeld.md",
+    "2- Kompendium Świata/4- Miasta/Berdusk.md",
+    "2- Kompendium Świata/4- Miasta/Arsalten.md",
+    "2- Kompendium Świata/3- Kultury/Andergastian.md",
+    "2- Kompendium Świata/3- Kultury/Nornhalmian.md",
+    "2- Kompendium Świata/2- Kraje/Andergast.md",
+    "2- Kompendium Świata/1- Kontynent/Gretin.md",
+    "1- Strony Główne/3- Strona Główna Kompendium Gracza.md",
+    "1- Strony Główne/2- Strona Główna Kompendium Świata.md",
+    "1- Strony Główne/1- Strona Główna Projektu.md",
+    "90- Snippets/WorldBuiling Snippets.canvas",
+    "1- Strony Główne/4- Strona Główna Kompendium Kronik.md",
+    "0- Changelogs/1- Demo v0.0.1.md",
+    "90- Assets/Mapa_Nornhalm.png",
+    "90- Snippets/Artefakty.md",
+    "90- Assets/1- Szablony Atria/Dusk Feld ten/Ten.md",
+    "90- Grafy/Szablony.canvas",
+    "90- Assets/1- Szablony Atria/Dusk Feld ten/Feld.md",
+    "90- Assets/1- Szablony Atria/Dusk Feld ten/Dusk.md",
+    "90- Grafy/Timeline Gretin.canvas",
+    "2- Kompendium Świata/2- Kraje/Barusu.md",
+    "90- Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin v1.png",
+    "90- Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin v1 No Borders.png",
+    "90- Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin v2.png",
+    "90- Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin v3.png",
+    "90- Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin Origin.png",
+    "2- Kompendium Świata/2- Kraje/Virigia.md",
+    "1- Strony Główne/Strona Główna Kompendium Świata.md",
+    "1- Strony Główne/Strona Główna Projektu.md",
+    "90- Grafy",
+    "90- Assets/2- Mapy Kontynentów/1- Gretin/Mapa_Gretin Origin No Borders.png",
+    "90- Assets/2- Mapy Kontynentów/1- Gretin",
+    "90- Assets/Mapa_fabelfeld.png",
+    "90- Assets/2- Mapy Kontynentów",
+    "90- Assets/Mapa_Arsalten.png",
+    "90- Assets/1- Szablony Atria",
+    "90- Assets",
+    "4- Grafy/Timeline Gretin.canvas",
+    "4- Grafy/Szablony.canvas",
+    "4- Grafy",
+    "3- Assets/2- Mapy Kontynentów/1- Gretin",
+    "3- Assets/2- Mapy Kontynentów",
+    "3- Assets/1- Szablony Atria",
+    "3- Assets",
+    "Grafy/Szablony.canvas",
+    "Grafy/Bez nazwy.canvas",
+    "Grafy/Timeline Gretin.canvas",
+    "Bez nazwy.canvas"
+  ]
+}

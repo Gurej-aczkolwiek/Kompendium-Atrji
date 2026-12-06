@@ -1,0 +1,1 @@
+**Arkana**: Trzeci korzeń świata, energia zwana magiczną mocą, będącą wszędzie, gdzie tylko wybrani mogą z niej korzystać i wykonywać sztuczki, zaklęcia oraz rytuały.     

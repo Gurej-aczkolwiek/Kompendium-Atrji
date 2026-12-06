@@ -1,0 +1,181 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 20,
+    "emojiStyle": "native",
+    "iconColor": "#b63a3a",
+    "recentlyUsedIcons": [
+      "LiScrollText",
+      "LiPartyPopper",
+      "RaCastleFlag",
+      "LiApple",
+      "RaGroundbreaker",
+      "LiPuzzle",
+      "LiHouse",
+      "RaCandle",
+      "LiLayoutDashboard",
+      "LiHotel",
+      "RaQueenCrown",
+      "LiCastle",
+      "RaCrossedBones",
+      "LiMapPinHouse"
+    ],
+    "recentlyUsedIconsSize": 25,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": true,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "DM": "LiHatGlasses",
+  "DM/Kampanie": "RaCompass",
+  "DM/Dziennik": "LiNotebook",
+  "DM/Narzędzia": "LiWrench",
+  "DM/Gracze": "RaArcher",
+  "DM/Sekrety": "LiBackpack",
+  "DM/Narzędzia/Szablony": "LiPuzzle",
+  "dupa": "LiBookMarked",
+  "dupa/Admin": "LiHatGlasses",
+  "dupa/Assets": "LiPuzzle",
+  "dupa/Opowieści": "RaQuillInk",
+  "dupa/Podręczniki": "LiBook",
+  "dupa/Wiki Świata": "LiGlobe",
+  "dupa/Podręczniki/Homebrew": "LiBeer",
+  "dupa/Wiki Świata/Elementy Świata": "LiPuzzle",
+  "dupa/Wiki Świata/Grafy": "LiPaintbrush",
+  "dupa/Wiki Świata/Historia": "LiHourglass",
+  "dupa/Wiki Świata/Istoty": "LiAnnoyed",
+  "dupa/Wiki Świata/Kontynenty": "LiGlobe2",
+  "dupa/Wiki Świata/Kraj": "RaCastleFlag",
+  "dupa/Wiki Świata/Miasta": "RaTower",
+  "dupa/Wiki Świata/Miejsca": "LiMapPin",
+  "dupa/Wiki Świata/Organizacje": "LiBackpack",
+  "dupa/Wiki Świata/Religia": "LiEye",
+  "dupa/Wiki Świata/Zasady świata": "RaCog",
+  "Kompendium Projektu Atrji/Assets": "LiPuzzle",
+  "Kompendium Projektu Atrji/Kompendium Gracza": "LiChessKnight",
+  "Kompendium Projektu Atrji/Kompendium Kampanii": "LiCompass",
+  "Kompendium Projektu Atrji/Kompendium Świata": "LiEarth",
+  "Ala Zettelkasten System": "LiFeather",
+  "Assets global": "LiAudioLines",
+  "Gamedev": "LiGamepad",
+  "Kampanie": "LiCompass",
+  "Kompendium Świata/Istory": {
+    "iconName": "LiBaby",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata": {
+    "iconName": "LiGlobe2",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/1- Kontynent": {
+    "iconName": "LiLandPlot",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/2- Kraje": {
+    "iconName": "LiChessKing",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/2- Kraje/Andergast.md": "RaQueenCrown",
+  "2- Kompendium Świata/2- Kraje/Barusu.md": {
+    "iconName": "RaCrossedBones",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/2- Kraje/Nornhalm.md": {
+    "iconName": "RaQueenCrown",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/2- Kraje/Virigia.md": "RaCrossedBones",
+  "2- Kompendium Świata/3- Kultury": {
+    "iconName": "LiBookOpen",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/4- Miasta": {
+    "iconName": "LiMapPinHouse",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/4- Miasta/Arsalten.md": {
+    "iconName": "LiHouseHeart",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/4- Miasta/Berdusk.md": {
+    "iconName": "RaCastleFlag",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/4- Miasta/Fabelfeld.md": "LiHotel",
+  "2- Kompendium Świata/4- Miasta/Lichtfeld.md": {
+    "iconName": "LiHotel",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/6- Religia": "RaCandle",
+  "2- Kompendium Świata/5- Organizacje": {
+    "iconName": "LiVenetianMask",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/5- Organizacje/Fatum Stulti.md": {
+    "iconName": "RaPlainDagger",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/7- Wydarzenia": {
+    "iconName": "LiHourglass",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/7- Wydarzenia/Zapadnięcie Uspor.md": {
+    "iconName": "LiAlertTriangle",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/7- Wydarzenia/Przewrót Arkany.md": {
+    "iconName": "LiAlertTriangle",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/7- Wydarzenia/Wypalenie Osille.md": {
+    "iconName": "LiAlertTriangle",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/7- Wydarzenia/Rozpad ByrnGastu.md": {
+    "iconName": "LiAward",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/8- Żródła": {
+    "iconName": "LiHistory",
+    "iconColor": "#b63a3a"
+  },
+  "2- Kompendium Świata/8- Żródła/Dziennik Tarrena Sailera.md": {
+    "iconName": "LiBook",
+    "iconColor": "#b63a3a"
+  },
+  "1- Strony Główne": "LiHouse",
+  "1- Strony Główne/Strona Główna Projektu.md": {
+    "iconName": "LiHome",
+    "iconColor": "#b63a3a"
+  },
+  "1- Strony Główne/Strona Główna Kompendium Świata.md": {
+    "iconName": "LiGlobe",
+    "iconColor": "#b63a3a"
+  },
+  "90- Assets": "LiPuzzle",
+  "90- Grafy": "LiLayoutDashboard",
+  "2- Kompendium Świata/6- Religia/Droga Dwunastu.md": "LiApple",
+  "2- Kompendium Świata/4- Miasta/Ferdok.md": "RaCastleFlag",
+  "2- Kompendium Świata/2- Kraje/Uswor.md": "RaCrossedBones",
+  "2- Kompendium Świata/9- Święta": "LiPartyPopper",
+  "0- Changelogs": "LiScrollText",
+  "90- Snippets": "LiPuzzle",
+  "2- Kompendium Świata/4- Miasta/Glamdusk.md": "RaCastleFlag"
+}
