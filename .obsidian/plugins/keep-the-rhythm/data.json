@@ -16570,12 +16570,191 @@
             "timeKey": "11:10",
             "w": 0,
             "c": 0
+          },
+          {
+            "timeKey": "11:45",
+            "w": -212,
+            "c": -1442
           }
         ],
         "id": 1024
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/1- Kontynent/Gretin.md",
+        "wordCountStart": 836,
+        "charCountStart": 6202,
+        "changes": [
+          {
+            "timeKey": "11:45",
+            "w": 0,
+            "c": 1
+          }
+        ],
+        "id": 1025
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "0- Changelogs/1- Demo v0.0.1.md",
+        "wordCountStart": 78,
+        "charCountStart": 1428,
+        "changes": [],
+        "id": 1026
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "1- Strony Główne/1- Strona Główna Projektu.md",
+        "wordCountStart": 1130,
+        "charCountStart": 7741,
+        "changes": [],
+        "id": 1027
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "1- Strony Główne/2- Strona Główna Kompendium Świata.md",
+        "wordCountStart": 1129,
+        "charCountStart": 7771,
+        "changes": [],
+        "id": 1028
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "1- Strony Główne/3- Strona Główna Kompendium Gracza.md",
+        "wordCountStart": 0,
+        "charCountStart": 0,
+        "changes": [],
+        "id": 1029
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "1- Strony Główne/4- Strona Główna Kompendium Kronik.md",
+        "wordCountStart": 0,
+        "charCountStart": 0,
+        "changes": [],
+        "id": 1030
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Andergast.md",
+        "wordCountStart": 796,
+        "charCountStart": 7045,
+        "changes": [],
+        "id": 1031
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Barusu.md",
+        "wordCountStart": 526,
+        "charCountStart": 3807,
+        "changes": [],
+        "id": 1032
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Uswor.md",
+        "wordCountStart": 2,
+        "charCountStart": 25,
+        "changes": [],
+        "id": 1033
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Virigia.md",
+        "wordCountStart": 133,
+        "charCountStart": 956,
+        "changes": [],
+        "id": 1034
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/3- Kultury/Andergastian.md",
+        "wordCountStart": 1134,
+        "charCountStart": 8223,
+        "changes": [],
+        "id": 1035
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/3- Kultury/Nornhalmian.md",
+        "wordCountStart": 279,
+        "charCountStart": 2002,
+        "changes": [],
+        "id": 1036
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/4- Miasta/Arsalten.md",
+        "wordCountStart": 1124,
+        "charCountStart": 8060,
+        "changes": [],
+        "id": 1037
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/4- Miasta/Berdusk.md",
+        "wordCountStart": 328,
+        "charCountStart": 2322,
+        "changes": [],
+        "id": 1038
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/4- Miasta/Fabelfeld.md",
+        "wordCountStart": 821,
+        "charCountStart": 5902,
+        "changes": [],
+        "id": 1039
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/4- Miasta/Ferdok.md",
+        "wordCountStart": 302,
+        "charCountStart": 2212,
+        "changes": [],
+        "id": 1040
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/4- Miasta/Lichtfeld.md",
+        "wordCountStart": 79,
+        "charCountStart": 516,
+        "changes": [],
+        "id": 1041
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/5- Organizacje/Fatum Stulti.md",
+        "wordCountStart": 67,
+        "charCountStart": 486,
+        "changes": [],
+        "id": 1042
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/6- Religia/Droga Dwunastu.md",
+        "wordCountStart": 139,
+        "charCountStart": 1035,
+        "changes": [],
+        "id": 1043
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/7- Wydarzenia/Otwarcie Handlu Ludzko Elfickiego w Nornhalmie.md",
+        "wordCountStart": 414,
+        "charCountStart": 2819,
+        "changes": [],
+        "id": 1044
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/7- Wydarzenia/Przewrót Arkany.md",
+        "wordCountStart": 262,
+        "charCountStart": 1949,
+        "changes": [],
+        "id": 1045
       }
     ],
-    "wholeVaultWordCount": 11764,
-    "wholeVaultCharCount": 85473
+    "wholeVaultWordCount": 11552,
+    "wholeVaultCharCount": 84032
   }
 }

@@ -7,7 +7,7 @@ banner-x: 53
 banner-y: 31
 dg-publish: true
 ---
-#KompendiumŚwiata #Kontynent
+#KompendiumŚwiata #Kontynent 
 
 > Szczerze mówiąc przyjacielu, nie wiem dlaczego, ale coś czuje do tego kontynentu. Uwielbiam widok gęstych pełnych życia lasów, oraz lekko chaotycznych, czystych rzek. Nie zapominając o fenomenalnych, masywnych górach.  Poza tym to jest kwestia że wiele rzeczy tutaj działa jak mechanizm w młynie który z ziarna robi mąkę a z niej przepyszny chleb, poczucie bezpieczeństwa w murach większych miast oraz gościnność mniejszych wiosek. Niestety przyjacielu nie mogę się aż tak rozgadywać na ten temat, ale od tego są moje notatki tutaj z którymi oczywiście się podzielę. *~Kartograf*
  
