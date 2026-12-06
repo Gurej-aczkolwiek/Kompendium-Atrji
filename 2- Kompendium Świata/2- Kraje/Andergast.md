@@ -10,7 +10,7 @@ banner-radius: 3
 
 > Nie mogłem się doczekać przyjacielu! Andergast - kraj który pokazał że trzeba walczyć o swoje. Może to mnie przyciąga tutaj - a szczególnie do stolicy? Mało ruin, przez to czystsze lasy. Architektura która się wykreowała po Rozpadzie ByrnGastu, sztuka bez cenzury władcy. AH! Te tradycje - mają swoje korzenie co prawda za czasów ByrnGastu, ale one się ładnie rozwinęły w swoją drogę. Czasem żałuje że nie mogę brać udziału w obrzędach związanych z tradycjami. Przepraszam przyjacielu, chciałeś poczytać tylko powiedz co potrzebujesz wiedzieć. *~Kartograf*. 
 
-Andergast to kraj który zasłużył na swe miano. Piękny Kraj lub zwany również Krajem walczących o przyszłość. Ponieważ Jezioro Yaruga było głównym miejscem akcji związanym z [[Rozpad ByrnGastu|Rozpadem ByrnGastu]], gdzie tam się odbywały debaty, głosowania i końcowo ustalenia związane z nowymi granicami dwój narodzonych Krajów - Andergastu i Byrnu 
+**Andergast** to kraj który zasłużył na swe miano. Piękny Kraj lub zwany również Krajem walczących o przyszłość. Ponieważ Jezioro Yaruga było głównym miejscem akcji związanym z [[Rozpad ByrnGastu|Rozpadem ByrnGastu]], gdzie tam się odbywały debaty, głosowania i końcowo ustalenia związane z nowymi granicami dwój narodzonych Krajów - Andergastu i Byrnu 
 
 ## Geografia
 Mający mało ruin co powoduje że natura mogła się skupić bardziej na rozwoju, a nie maskowaniu ich i walcząc o to żeby korzenie się nie rozerwały, Andergast może się szczycić posiadając największe jezioro kontynentu Yaruge, które powstało gdy Meteor spadł na ziemie tworząc masywny krater, który ostztecznie zalała woda. 

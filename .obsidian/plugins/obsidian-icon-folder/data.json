@@ -6,6 +6,9 @@
     "emojiStyle": "native",
     "iconColor": "#b63a3a",
     "recentlyUsedIcons": [
+      "RaTrophy",
+      "LiAlertTriangle",
+      "LiBook",
       "LiScrollText",
       "LiPartyPopper",
       "RaCastleFlag",
@@ -92,16 +95,10 @@
     "iconName": "LiChessKing",
     "iconColor": "#b63a3a"
   },
-  "2- Kompendium Świata/2- Kraje/Andergast.md": "RaQueenCrown",
-  "2- Kompendium Świata/2- Kraje/Barusu.md": {
-    "iconName": "RaCrossedBones",
-    "iconColor": "#b63a3a"
-  },
   "2- Kompendium Świata/2- Kraje/Nornhalm.md": {
     "iconName": "RaQueenCrown",
     "iconColor": "#b63a3a"
   },
-  "2- Kompendium Świata/2- Kraje/Virigia.md": "RaCrossedBones",
   "2- Kompendium Świata/3- Kultury": {
     "iconName": "LiBookOpen",
     "iconColor": "#b63a3a"
@@ -114,22 +111,10 @@
     "iconName": "LiHouseHeart",
     "iconColor": "#b63a3a"
   },
-  "2- Kompendium Świata/4- Miasta/Berdusk.md": {
-    "iconName": "RaCastleFlag",
-    "iconColor": "#b63a3a"
-  },
   "2- Kompendium Świata/4- Miasta/Fabelfeld.md": "LiHotel",
-  "2- Kompendium Świata/4- Miasta/Lichtfeld.md": {
-    "iconName": "LiHotel",
-    "iconColor": "#b63a3a"
-  },
   "2- Kompendium Świata/6- Religia": "RaCandle",
   "2- Kompendium Świata/5- Organizacje": {
     "iconName": "LiVenetianMask",
-    "iconColor": "#b63a3a"
-  },
-  "2- Kompendium Świata/5- Organizacje/Fatum Stulti.md": {
-    "iconName": "RaPlainDagger",
     "iconColor": "#b63a3a"
   },
   "2- Kompendium Świata/7- Wydarzenia": {
@@ -138,18 +123,6 @@
   },
   "2- Kompendium Świata/7- Wydarzenia/Zapadnięcie Uspor.md": {
     "iconName": "LiAlertTriangle",
-    "iconColor": "#b63a3a"
-  },
-  "2- Kompendium Świata/7- Wydarzenia/Przewrót Arkany.md": {
-    "iconName": "LiAlertTriangle",
-    "iconColor": "#b63a3a"
-  },
-  "2- Kompendium Świata/7- Wydarzenia/Wypalenie Osille.md": {
-    "iconName": "LiAlertTriangle",
-    "iconColor": "#b63a3a"
-  },
-  "2- Kompendium Świata/7- Wydarzenia/Rozpad ByrnGastu.md": {
-    "iconName": "LiAward",
     "iconColor": "#b63a3a"
   },
   "2- Kompendium Świata/8- Żródła": {
@@ -171,11 +144,18 @@
   },
   "90- Assets": "LiPuzzle",
   "90- Grafy": "LiLayoutDashboard",
-  "2- Kompendium Świata/6- Religia/Droga Dwunastu.md": "LiApple",
-  "2- Kompendium Świata/4- Miasta/Ferdok.md": "RaCastleFlag",
-  "2- Kompendium Świata/2- Kraje/Uswor.md": "RaCrossedBones",
   "2- Kompendium Świata/9- Święta": "LiPartyPopper",
   "0- Changelogs": "LiScrollText",
   "90- Snippets": "LiPuzzle",
-  "2- Kompendium Świata/4- Miasta/Glamdusk.md": "RaCastleFlag"
+  "2- Kompendium Świata/8- Żródła/Kartki z Dziennika Dargorlma.md": "LiBook",
+  "2- Kompendium Świata/4- Miasta/Berdusk.md": "RaCastleFlag",
+  "2- Kompendium Świata/4- Miasta/Glamdusk.md": "RaCastleFlag",
+  "2- Kompendium Świata/4- Miasta/Lichtfeld.md": "LiHotel",
+  "2- Kompendium Świata/7- Wydarzenia/Otwarcie Handlu Ludzko Elfickiego w Nornhalmie.md": "RaTrophy",
+  "2- Kompendium Świata/7- Wydarzenia/Przewrót Arkany.md": "LiAlertTriangle",
+  "2- Kompendium Świata/7- Wydarzenia/Rozpad ByrnGastu.md": "LiAlertTriangle",
+  "2- Kompendium Świata/7- Wydarzenia/Wypalenie Osille.md": "LiAlertTriangle",
+  "2- Kompendium Świata/7- Wydarzenia/Zapadnięcie Uswor.md": "LiAlertTriangle",
+  "2- Kompendium Świata/2- Kraje/Andergast.md": "RaQueenCrown",
+  "2- Kompendium Świata/2- Kraje/Barusu.md": "RaCrossedBones"
 }

@@ -4,7 +4,7 @@
     {
       "name": "Kalendarz Ogólny",
       "description": "",
-      "id": "ID_bad9dbdb7b78",
+      "id": "ID_8ac93b0b5928",
       "showIntercalarySeparately": true,
       "static": {
         "incrementDay": false,
@@ -167,56 +167,46 @@
           {
             "id": "ID_583a1aa8aaca",
             "name": "Lato",
-            "type": "Periodic",
             "color": "#fbff00",
+            "type": "Periodic",
+            "kind": "None",
             "duration": 90,
             "peak": 0,
             "weatherOffset": 56,
-            "weatherPeak": 5,
-            "kind": "Custom",
-            "weather": {
-              "tempRange": [
-                -7,
-                2
-              ],
-              "precipitationChance": 0.5,
-              "precipitationIntensity": 0.375,
-              "cloudy": 0.75,
-              "windy": 0.25
-            }
+            "weatherPeak": 5.6000000000000005
           },
           {
             "id": "ID_a8494abb3879",
             "name": "Jesień",
-            "type": "Periodic",
             "color": "#ff9500",
+            "type": "Periodic",
+            "kind": "None",
             "duration": 90,
             "peak": 0,
             "weatherOffset": 56,
-            "weatherPeak": 5,
-            "kind": "None"
+            "weatherPeak": 5.6000000000000005
           },
           {
             "id": "ID_48a8098aea7a",
             "name": "Zima",
-            "type": "Periodic",
             "color": "#2d72fb",
+            "type": "Periodic",
+            "kind": "None",
             "duration": 90,
             "peak": 0,
             "weatherOffset": 56,
-            "weatherPeak": 5,
-            "kind": "None"
+            "weatherPeak": 5.6000000000000005
           },
           {
             "id": "ID_c8caf839c93b",
             "name": "Wiosna",
-            "type": "Periodic",
             "color": "#42ff7e",
+            "type": "Periodic",
+            "kind": "None",
             "duration": 90,
             "peak": 0,
             "weatherOffset": 56,
-            "weatherPeak": 5,
-            "kind": "None"
+            "weatherPeak": 5.6000000000000005
           }
         ],
         "offset": 0,
@@ -237,9 +227,9 @@
         "defaultLocation": ""
       },
       "current": {
-        "day": 4,
+        "day": 3,
         "month": 3,
-        "year": 114
+        "year": 5
       },
       "events": [
         {
@@ -248,7 +238,7 @@
           "date": {
             "day": 1,
             "month": 11,
-            "year": 75
+            "year": 25
           },
           "id": "ID_da688809e8ea",
           "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Przewrót Arkany.md",
@@ -261,7 +251,7 @@
           "end": {
             "day": 1,
             "month": 0,
-            "year": 80
+            "year": 30
           }
         },
         {
@@ -270,7 +260,7 @@
           "date": {
             "day": 6,
             "month": 3,
-            "year": 68
+            "year": 18
           },
           "id": "ID_7a39ab294b0b",
           "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Rozpad ByrnGastu.md",
@@ -283,7 +273,7 @@
           "end": {
             "day": 12,
             "month": 9,
-            "year": 68
+            "year": 18
           }
         },
         {
@@ -292,7 +282,7 @@
           "date": {
             "day": 3,
             "month": 9,
-            "year": 55
+            "year": 5
           },
           "id": "ID_8bcbc9ba1908",
           "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Wypalenie Osille.md",
@@ -303,9 +293,9 @@
           },
           "type": "Range",
           "end": {
-            "day": 7,
-            "month": 10,
-            "year": 55
+            "day": 5,
+            "month": 9,
+            "year": 5
           }
         },
         {
@@ -314,7 +304,7 @@
           "date": {
             "day": 13,
             "month": 8,
-            "year": 55
+            "year": 5
           },
           "id": "ID_c9894bf838b8",
           "note": "Kompendium Atrji/Kompendium Świata/Wydarzenia/Zapadnięcie Uspor.md",
@@ -327,8 +317,25 @@
           "end": {
             "day": 4,
             "month": 11,
-            "year": 55
+            "year": 5
           }
+        },
+        {
+          "name": "Otwarcie Handlu Ludzko Elfickiego w Nornhalmie",
+          "description": null,
+          "date": {
+            "day": 9,
+            "month": 1,
+            "year": 12
+          },
+          "id": "ID_e8eaba6af82a",
+          "note": "1- Kompendium Atrji/2- Kompendium Świata/7- Wydarzenia/Otwarcie Handlu Ludzko Elfickiego w Nornhalmie.md",
+          "category": null,
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Date"
         }
       ],
       "categories": [
@@ -383,5 +390,5 @@
       "DEFAULT"
     ]
   ],
-  "defaultCalendar": "ID_bad9dbdb7b78"
+  "defaultCalendar": "ID_8ac93b0b5928"
 }

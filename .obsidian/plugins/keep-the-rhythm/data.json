@@ -106,7 +106,8 @@
       "2026-07-26",
       "2026-08-22",
       "2026-10-04",
-      "2026-11-01"
+      "2026-11-01",
+      "2026-12-06"
     ],
     "dailyActivity": [
       {
@@ -16554,33 +16555,6 @@
       },
       {
         "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/2- Kraje/Nornhalm.md",
-        "wordCountStart": 537,
-        "charCountStart": 4431,
-        "changes": [],
-        "id": 1023
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/4- Miasta/Glamdusk.md",
-        "wordCountStart": 290,
-        "charCountStart": 2012,
-        "changes": [
-          {
-            "timeKey": "11:10",
-            "w": 0,
-            "c": 0
-          },
-          {
-            "timeKey": "11:45",
-            "w": -212,
-            "c": -1442
-          }
-        ],
-        "id": 1024
-      },
-      {
-        "date": "2026-12-06",
         "filePath": "2- Kompendium Świata/1- Kontynent/Gretin.md",
         "wordCountStart": 836,
         "charCountStart": 6202,
@@ -16635,67 +16609,11 @@
       },
       {
         "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/2- Kraje/Andergast.md",
-        "wordCountStart": 796,
-        "charCountStart": 7045,
-        "changes": [],
-        "id": 1031
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/2- Kraje/Barusu.md",
-        "wordCountStart": 526,
-        "charCountStart": 3807,
-        "changes": [],
-        "id": 1032
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/2- Kraje/Uswor.md",
-        "wordCountStart": 2,
-        "charCountStart": 25,
-        "changes": [],
-        "id": 1033
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/2- Kraje/Virigia.md",
-        "wordCountStart": 133,
-        "charCountStart": 956,
-        "changes": [],
-        "id": 1034
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/3- Kultury/Andergastian.md",
-        "wordCountStart": 1134,
-        "charCountStart": 8223,
-        "changes": [],
-        "id": 1035
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/3- Kultury/Nornhalmian.md",
-        "wordCountStart": 279,
-        "charCountStart": 2002,
-        "changes": [],
-        "id": 1036
-      },
-      {
-        "date": "2026-12-06",
         "filePath": "2- Kompendium Świata/4- Miasta/Arsalten.md",
         "wordCountStart": 1124,
         "charCountStart": 8060,
         "changes": [],
         "id": 1037
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/4- Miasta/Berdusk.md",
-        "wordCountStart": 328,
-        "charCountStart": 2322,
-        "changes": [],
-        "id": 1038
       },
       {
         "date": "2026-12-06",
@@ -16707,38 +16625,6 @@
       },
       {
         "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/4- Miasta/Ferdok.md",
-        "wordCountStart": 302,
-        "charCountStart": 2212,
-        "changes": [],
-        "id": 1040
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/4- Miasta/Lichtfeld.md",
-        "wordCountStart": 79,
-        "charCountStart": 516,
-        "changes": [],
-        "id": 1041
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/5- Organizacje/Fatum Stulti.md",
-        "wordCountStart": 67,
-        "charCountStart": 486,
-        "changes": [],
-        "id": 1042
-      },
-      {
-        "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/6- Religia/Droga Dwunastu.md",
-        "wordCountStart": 139,
-        "charCountStart": 1035,
-        "changes": [],
-        "id": 1043
-      },
-      {
-        "date": "2026-12-06",
         "filePath": "2- Kompendium Świata/7- Wydarzenia/Otwarcie Handlu Ludzko Elfickiego w Nornhalmie.md",
         "wordCountStart": 414,
         "charCountStart": 2819,
@@ -16747,14 +16633,143 @@
       },
       {
         "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/7- Wydarzenia/Przewrót Arkany.md",
-        "wordCountStart": 262,
-        "charCountStart": 1949,
+        "filePath": "2- Kompendium Świata/6- Religia/Droga Dwunastu.md",
+        "wordCountStart": 139,
+        "charCountStart": 1035,
         "changes": [],
-        "id": 1045
+        "id": 1046
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Andergast.md",
+        "wordCountStart": 796,
+        "charCountStart": 7049,
+        "changes": [],
+        "id": 1047
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/4- Miasta/Glamdusk.md",
+        "wordCountStart": 78,
+        "charCountStart": 570,
+        "changes": [
+          {
+            "timeKey": "13:40",
+            "w": 33,
+            "c": 251
+          },
+          {
+            "timeKey": "13:45",
+            "w": 18,
+            "c": 150
+          },
+          {
+            "timeKey": "13:50",
+            "w": -2,
+            "c": -11
+          },
+          {
+            "timeKey": "13:55",
+            "w": -8,
+            "c": -62
+          },
+          {
+            "timeKey": "14:05",
+            "w": 7,
+            "c": 54
+          },
+          {
+            "timeKey": "14:15",
+            "w": 6,
+            "c": 35
+          },
+          {
+            "timeKey": "14:25",
+            "w": 12,
+            "c": 75
+          },
+          {
+            "timeKey": "14:30",
+            "w": 3,
+            "c": 17
+          },
+          {
+            "timeKey": "14:35",
+            "w": 24,
+            "c": 174
+          },
+          {
+            "timeKey": "14:40",
+            "w": 1,
+            "c": 11
+          },
+          {
+            "timeKey": "15:10",
+            "w": 9,
+            "c": 52
+          },
+          {
+            "timeKey": "15:15",
+            "w": 13,
+            "c": 71
+          },
+          {
+            "timeKey": "15:20",
+            "w": 24,
+            "c": 141
+          },
+          {
+            "timeKey": "15:25",
+            "w": 11,
+            "c": 71
+          },
+          {
+            "timeKey": "15:35",
+            "w": 0,
+            "c": 2
+          },
+          {
+            "timeKey": "15:40",
+            "w": 71,
+            "c": 490
+          },
+          {
+            "timeKey": "15:45",
+            "w": 19,
+            "c": 129
+          },
+          {
+            "timeKey": "15:50",
+            "w": 0,
+            "c": 0
+          }
+        ],
+        "id": 1048
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Nornhalm.md",
+        "wordCountStart": 538,
+        "charCountStart": 4444,
+        "changes": [],
+        "id": 1049
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "90- Assets/1- Szablony Atria/dopuki ten komentarz jest widoczny to znaczy że nie zostały wypisane wszystkie atrakcje.md",
+        "wordCountStart": 0,
+        "charCountStart": 0,
+        "changes": [
+          {
+            "timeKey": "15:55",
+            "w": 13,
+            "c": 89
+          }
+        ],
+        "id": 1050
       }
     ],
-    "wholeVaultWordCount": 11552,
-    "wholeVaultCharCount": 84032
+    "wholeVaultWordCount": 11809,
+    "wholeVaultCharCount": 85802
   }
 }

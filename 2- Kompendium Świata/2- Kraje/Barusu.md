@@ -9,7 +9,7 @@ banner-fade: -115
 
 > Chyba tutaj jest odpowiedź dlaczego czuje małe ciepełko w sercu jak mam tylko okazje opisać coś związanego z tym krajem, który był potęgą wśród innych krajów Gretin. Może bez większego czekania podam ci wprost moje notatki i razem je przeczytamy? *~Kartograf* 
 
-Barusu potęga [[Gretin]], która się zrodziła z małego klanu *Barusukian*, do mocarstwa zajmującą znaczną część kontynentu. Przez czas istnienia tego królestwa, ono pełniło funkcję kropki kończącej zadnie. Czyli ostateczne zdanie w różnych konfliktach do których wkraczało Barusu było dla niego.     
+**Barusu** potęga [[Gretin]], która się zrodziła z małego klanu *Barusukian*, do mocarstwa zajmującą znaczną część kontynentu. Przez czas istnienia tego królestwa, ono pełniło funkcję kropki kończącej zadnie. Czyli ostateczne zdanie w różnych konfliktach do których wkraczało Barusu było dla niego.     
 ## Geografia
 Tereny tego kraju są bardzo zróżnicowane, od kwiecistych lub obsianych zbożem polan, przez gęste lasy razem z lekko chaotycznymi, czystymi rzekami, aż do szczytów gór. Znajdzie się parę wysp o których możesz poczytać niżej.  
 
