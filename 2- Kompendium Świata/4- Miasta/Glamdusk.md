@@ -13,7 +13,7 @@ Miasto te nosi nazwę od czasu gdy została wykonana *Rzeź na Goblinach i Orkac
 
 >  Mam dla ciebie Przyjacielu ciekawostkę, Końcówka *dusk* jest pozostałością gwary gdzie nazwy miast kończą się na ową końcówkę, teraz to jest bardziej tradycja niż coś co ma większe znaczenie. *~Kartograf* 
 
-Po rzezi miasto otacza Mur, który funkcjonuje jako koszary dla straży, więzienie dla skazanych i oczywiście jako obronę miasta. 
+Po rzezi miasto otacza Mur, który funkcjonuje jako koszary dla straży, więzienie dla skazanych i oczywiście jako obronę miasta. Budowany w dużej prędkości przy pomocy Krasnoludów, gdzie wysoka jakość jest dalej zachowana.  
 
 ## Lista Miejsc 
 ### Mapa

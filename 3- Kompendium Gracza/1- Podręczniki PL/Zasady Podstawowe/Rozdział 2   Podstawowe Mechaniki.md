@@ -1,0 +1,1 @@
+#KompendiumGracza #CoreBook

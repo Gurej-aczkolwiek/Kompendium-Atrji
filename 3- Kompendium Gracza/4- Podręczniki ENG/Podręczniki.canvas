@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"a454013fa112573f","x":-600,"y":-440,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Armory_of_the_Warring_Kingdoms.pdf"},
+		{"id":"85b8719a7ea4e3bc","x":-200,"y":-440,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Aventuria_Almanac.pdf"},
+		{"id":"6cc2f70c403044b5","x":200,"y":-440,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Aventuria_Armory.pdf"},
+		{"id":"7442bd59e88da825","x":-600,"y":-40,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Aventuria_Compendium_v2.pdf"},
+		{"id":"985e7edf5ff473a8","x":-200,"y":-40,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Aventurian Bestiary.pdf"},
+		{"id":"2ad0824bfb71f500","x":200,"y":-40,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Gods_of_Aventuria.pdf"},
+		{"id":"560b94c53eea3cb2","x":-600,"y":360,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Inns And Taverns.pdf"},
+		{"id":"bd04b6efc97ef422","x":-200,"y":360,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Magic_of_Aventuria.pdf"},
+		{"id":"625582f3114ccd6d","x":200,"y":360,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/The Dark Eye 5th Edition Core Rules.pdf"},
+		{"id":"9f1e26b2cbdaa60b","x":-600,"y":760,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/The Dark Eye Quick-Start Rules.pdf"},
+		{"id":"013ed7e1ad85a658","x":-200,"y":760,"width":400,"height":400,"type":"file","file":"4- Podręczniki Rpg/The Dark Eye/Warring_Kingdoms_ Nostria_and_Andergast.pdf"}
+	],
+	"edges":[]
+}
