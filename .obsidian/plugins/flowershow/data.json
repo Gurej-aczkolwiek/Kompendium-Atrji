@@ -1,0 +1,9 @@
+{
+  "flowershowToken": "fs_pat_TUmTwqrAX6ddB1M0AuJk-lxtOxkhAwqx6xI_r0mnXdk",
+  "siteName": "Kompendium Atrji",
+  "rootDir": "",
+  "excludePatterns": [
+    "\\.excalidraw(\\.(md|excalidraw))?$"
+  ],
+  "lastSeenVersion": ""
+}

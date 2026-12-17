@@ -1,7 +1,9 @@
 ---
-dg-publish: true
+tags:
+  - KompendiumŚwiata
+  - Miasto
 ---
-#KompendiumŚwiata #Miasto 
+
 
 > Serce Nornhalmu, otoczone górami co daje poczucie bezpieczeństwa. Sporo miejsc do zwiedzenia, a szczególnie biblioteki co pamiętają znaczną część historii. Najpiękniejsze jest w tej stolicy że ona trwa i trwa w najlepsze i to daje owoce w postaci wspomnianych bibliotek. Szczerze nie mam kompletnie pojęcia, ale kompletnie tutaj nie lubię być, jakby coś czego nie rozumiem mnie kuło w serce *~Kartograf* 
 

@@ -1,7 +1,9 @@
 ---
-dg-publish: true
+tags:
+  - KompendiumŚwiata
+  - Miasto
 ---
-#KompendiumŚwiata #Miasto 
+
 
 **Arsalten** - największa wieś Nornhalmu, leżąca na granicy z Andergastem i Byrnem.
 - Neutralna strefa dla uchodźców z obu krajów - wpuszczają, rzadko wypuszczają w głąb
@@ -41,7 +43,6 @@ główne cele tych zakazów jest pokazaniem że teren jest neutralny, i tutaj te
 ![[Mapa_Arsalten.png]]
 
 ### Atrakcje
-`dopuki ten komentarz jest widoczny to znaczy że nie zostały wypisane wszystkie atrakcje`
 - **Stary pałac Vitalda Arsala**: miejsce w którym wszystko się powoli rozbudowywało, zostało porzucone, ale dalej zachowywane w najlepszej możliwej kondycji. Opuszczenie tego budynku było głownie z powodu bólu jakiego syn Vitalda nie umiał przeprawić po śmierci ze starości ojca.  Rodzina Vitalda dalej żyje i włada tymi ziemiami, ale w kompletnie innym pałacyku 
 - **Statua [[Oracula Vagarum|Filho do Sol]]**: W trakcie budowy jednego z mieszkań została odkryta stara statua ducha słońca, zbudowana z czerwonego kamienia. Wiele symboli jest starych i nieczytelnych. Przedstawia ona Filho do Sol - boga słońca, a dokładniej mówiąc nowego dnia 
 - **Gospoda Niedźwiedzia Jama**: gospoda dedykowana dla uciekinierów z Andergastu przed wojną między Byrnem a Andergastem
@@ -63,24 +64,7 @@ główne cele tych zakazów jest pokazaniem że teren jest neutralny, i tutaj te
 - **Forteca Straży Nornhalmu**: Największa Forteca w Nornhalmie, będąca miejscem gdzie Straże  pilnują granicy która coraz bardziej jest pod znakiem zapytania, *czy ona się zmieni z powodu ciągle antagonistycznie nastawionego Byrnu?*
 - **Rynek**: mały skromny rynek niedaleko z Starego pałacu Vitalda
 - **Wieża Trzech Światów**: Wieża nie daleko Fortecy Straży, głównym jej celem jest być punktem obserwacyjnym, który leży na granicy Arsaltenu z idealnych widokiem na granice Andergastu i Byrnu
-- **Kościół [[Droga Dwunastu|Praiosa]]**[^3]: Kościół oddany bogu słońca, sprawiedliwości oraz Antymagii
-- **Kościół [[Droga Dwunastu|Borona]]**[^4]: Kościół oddany bogu tych co zasnęli na wieki, obok tego kościoła jest cmentarz 
-#### Karczmy
-##### Gorący kocioł: 
-Karczma witająca przy wejściu sporym kotłem w którym ciągle woda bulgocze gdy karczma jest otwarta. Lokal ten został założony 94 roku kalendarza ogólnego, gdy kiedyś z powodu biedy, gotowało się dla ubogich w takich kotłach kaszę lub zupy z resztek tego co było. 
-##### Tłuste co nie co: 
-Młody lokal założony w 107 roku kalendarza ogólnego. Głownie znana u mieszkańców za wspominane **Tłuste co nie co**,  a dokładniej mówiąc za dania ciężkie, dobre i co najważniejsze pomagające nabrać tłuszczyku na zimę 
-##### Kaczka Dziwaczka:
-Karczma mająca za sobą Baśń którą się opowiada dzieciom, gdy mają gorsze dni. Lokal nie należy do najmłodszych, ale i też nie do najstarszych ponieważ został założony w 76 roku kalendarza ogólnego, słynąca z małego posążku z brązu przy wejściu o pulchniutkiej wyglądzie kaczki 
-##### Kufel bez dna: 
-Legenda mówi że gdzieś na świecie istnieje kufel w którym jest tyle piwa że można pić i pić, a do dna się nigdy nie dostaniesz, więc opierając na tej legendzie powstała ta karczma co posiada największe kufle w całej wsi. Założona gdy jeszcze [[Andergast]] i [[Byrn]] tworzyli [[ByrnGast]], czyli w 64 roku kalendarza ogólnego. 
 
-#### lista innych miejsc:
-- Łaźnie x3 
-- Gildie Rzemieślnicze x5
-- Lecznice x12
-- Gildia Kupiecka x3
-- Gildia Łowców Goblinów i Orków [^1][^2] x6
 #### kościoły [[Droga Dwunastu|Drogi Dwunastki]]: 
 - Kościół Rondry Osady -> Główna strażnica 
 - Kościół Borona -> Cmentarzysko na obrzeżasz miasteczka

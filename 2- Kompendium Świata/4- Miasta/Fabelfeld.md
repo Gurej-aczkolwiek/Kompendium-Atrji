@@ -1,7 +1,9 @@
 ---
-dg-publish: true
+tags:
+  - KompendiumŚwiata
+  - Miasto
 ---
-#Miasto 
+
 
 Mimo nieprzyjemnego sąsiada, to sielankowe miasteczko leżące nie daleko Nlenore, słynące z najgłębszej ludzkiej kopalni i z tego powodu jest w posiadaniu nie małej ilości srebra i tym podobnych cennych metali.
 

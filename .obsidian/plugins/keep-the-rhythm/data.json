@@ -106,7 +106,8 @@
       "2026-07-26",
       "2026-08-22",
       "2026-10-04",
-      "2026-11-01"
+      "2026-11-01",
+      "2026-12-06"
     ],
     "dailyActivity": [
       {
@@ -15627,7 +15628,7 @@
       },
       {
         "date": "2026-11-01",
-        "filePath": "2- Kompendium Świata/1- Kontynent/Gretin.md",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
         "wordCountStart": 850,
         "charCountStart": 6195,
         "changes": [],
@@ -15911,7 +15912,7 @@
       },
       {
         "date": "2026-11-15",
-        "filePath": "2- Kompendium Świata/1- Kontynent/Gretin.md",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
         "wordCountStart": 850,
         "charCountStart": 6198,
         "changes": [
@@ -16081,7 +16082,7 @@
       },
       {
         "date": "2026-11-17",
-        "filePath": "2- Kompendium Świata/1- Kontynent/Gretin.md",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
         "wordCountStart": 850,
         "charCountStart": 6198,
         "changes": [],
@@ -16316,7 +16317,7 @@
       },
       {
         "date": "2026-12-03",
-        "filePath": "0- Changelogs/1- Demo v0.0.1.md",
+        "filePath": "90- Changelogs/1- Demo v0.0.1.md",
         "wordCountStart": 35,
         "charCountStart": 372,
         "changes": [
@@ -16368,7 +16369,7 @@
       },
       {
         "date": "2026-12-05",
-        "filePath": "0- Changelogs/1- Demo v0.0.1.md",
+        "filePath": "90- Changelogs/1- Demo v0.0.1.md",
         "wordCountStart": 36,
         "charCountStart": 376,
         "changes": [],
@@ -16422,7 +16423,7 @@
       },
       {
         "date": "2026-12-05",
-        "filePath": "2- Kompendium Świata/1- Kontynent/Gretin.md",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
         "wordCountStart": 834,
         "charCountStart": 6185,
         "changes": [
@@ -16581,7 +16582,7 @@
       },
       {
         "date": "2026-12-06",
-        "filePath": "2- Kompendium Świata/1- Kontynent/Gretin.md",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
         "wordCountStart": 836,
         "charCountStart": 6202,
         "changes": [
@@ -16595,7 +16596,7 @@
       },
       {
         "date": "2026-12-06",
-        "filePath": "0- Changelogs/1- Demo v0.0.1.md",
+        "filePath": "90- Changelogs/1- Demo v0.0.1.md",
         "wordCountStart": 78,
         "charCountStart": 1428,
         "changes": [],
@@ -16752,9 +16753,533 @@
         "charCountStart": 1949,
         "changes": [],
         "id": 1045
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/6- Religia/Droga Dwunastu.md",
+        "wordCountStart": 139,
+        "charCountStart": 1035,
+        "changes": [],
+        "id": 1046
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Andergast.md",
+        "wordCountStart": 796,
+        "charCountStart": 7049,
+        "changes": [],
+        "id": 1047
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/4- Miasta/Glamdusk.md",
+        "wordCountStart": 78,
+        "charCountStart": 570,
+        "changes": [
+          {
+            "timeKey": "13:40",
+            "w": 33,
+            "c": 251
+          },
+          {
+            "timeKey": "13:45",
+            "w": 18,
+            "c": 150
+          },
+          {
+            "timeKey": "13:50",
+            "w": -2,
+            "c": -11
+          },
+          {
+            "timeKey": "13:55",
+            "w": -8,
+            "c": -62
+          },
+          {
+            "timeKey": "14:05",
+            "w": 7,
+            "c": 54
+          },
+          {
+            "timeKey": "14:15",
+            "w": 6,
+            "c": 35
+          },
+          {
+            "timeKey": "14:25",
+            "w": 12,
+            "c": 75
+          },
+          {
+            "timeKey": "14:30",
+            "w": 3,
+            "c": 17
+          },
+          {
+            "timeKey": "14:35",
+            "w": 24,
+            "c": 174
+          },
+          {
+            "timeKey": "14:40",
+            "w": 1,
+            "c": 11
+          },
+          {
+            "timeKey": "15:10",
+            "w": 9,
+            "c": 52
+          },
+          {
+            "timeKey": "15:15",
+            "w": 13,
+            "c": 71
+          },
+          {
+            "timeKey": "15:20",
+            "w": 24,
+            "c": 141
+          },
+          {
+            "timeKey": "15:25",
+            "w": 11,
+            "c": 71
+          },
+          {
+            "timeKey": "15:35",
+            "w": 0,
+            "c": 2
+          },
+          {
+            "timeKey": "15:40",
+            "w": 71,
+            "c": 490
+          },
+          {
+            "timeKey": "15:45",
+            "w": 19,
+            "c": 129
+          },
+          {
+            "timeKey": "15:50",
+            "w": 0,
+            "c": 0
+          }
+        ],
+        "id": 1048
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "2- Kompendium Świata/2- Kraje/Nornhalm.md",
+        "wordCountStart": 538,
+        "charCountStart": 4444,
+        "changes": [],
+        "id": 1049
+      },
+      {
+        "date": "2026-12-06",
+        "filePath": "90- Assets/1- Szablony Atria/dopuki ten komentarz jest widoczny to znaczy że nie zostały wypisane wszystkie atrakcje.md",
+        "wordCountStart": 0,
+        "charCountStart": 0,
+        "changes": [
+          {
+            "timeKey": "15:55",
+            "w": 13,
+            "c": 89
+          }
+        ],
+        "id": 1050
+      },
+      {
+        "date": "2026-12-07",
+        "filePath": "2- Kompendium Świata/4- Miasta/Glamdusk.md",
+        "wordCountStart": 334,
+        "charCountStart": 2325,
+        "changes": [],
+        "id": 1051
+      },
+      {
+        "date": "2026-12-15",
+        "filePath": "2- Kompendium Świata/4- Miasta/Glamdusk.md",
+        "wordCountStart": 334,
+        "charCountStart": 2325,
+        "changes": [
+          {
+            "timeKey": "20:40",
+            "w": 0,
+            "c": 0
+          }
+        ],
+        "id": 1052
+      },
+      {
+        "date": "2026-12-15",
+        "filePath": "1- Strony Główne/1- Strona Główna Projektu.md",
+        "wordCountStart": 1131,
+        "charCountStart": 7746,
+        "changes": [
+          {
+            "timeKey": "20:40",
+            "w": 4,
+            "c": 89
+          }
+        ],
+        "id": 1053
+      },
+      {
+        "date": "2026-12-15",
+        "filePath": "90- Changelogs/1- Demo v0.0.1.md",
+        "wordCountStart": 78,
+        "charCountStart": 1428,
+        "changes": [
+          {
+            "timeKey": "20:40",
+            "w": 4,
+            "c": 96
+          }
+        ],
+        "id": 1054
+      },
+      {
+        "date": "2026-12-15",
+        "filePath": "1- Strony Główne/2- Strona Główna Kompendium Świata.md",
+        "wordCountStart": 1130,
+        "charCountStart": 7778,
+        "changes": [
+          {
+            "timeKey": "20:40",
+            "w": 4,
+            "c": 94
+          }
+        ],
+        "id": 1055
+      },
+      {
+        "date": "2026-12-15",
+        "filePath": "1- Strony Główne/3- Strona Główna Kompendium Gracza.md",
+        "wordCountStart": 23,
+        "charCountStart": 152,
+        "changes": [
+          {
+            "timeKey": "20:40",
+            "w": 4,
+            "c": 101
+          }
+        ],
+        "id": 1056
+      },
+      {
+        "date": "2026-12-15",
+        "filePath": "1- Strony Główne/4- Strona Główna Kompendium Kronik.md",
+        "wordCountStart": 1,
+        "charCountStart": 6,
+        "changes": [
+          {
+            "timeKey": "20:40",
+            "w": 4,
+            "c": 104
+          }
+        ],
+        "id": 1057
+      },
+      {
+        "date": "2026-12-15",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
+        "wordCountStart": 832,
+        "charCountStart": 6177,
+        "changes": [],
+        "id": 1058
+      },
+      {
+        "date": "2026-12-16",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
+        "wordCountStart": 832,
+        "charCountStart": 6177,
+        "changes": [],
+        "id": 1059
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/1- Kontynenty/Gretin.md",
+        "wordCountStart": 830,
+        "charCountStart": 6160,
+        "changes": [
+          {
+            "timeKey": "00:00",
+            "w": -12,
+            "c": -170
+          },
+          {
+            "timeKey": "11:50",
+            "w": -1,
+            "c": -100
+          }
+        ],
+        "id": 1060
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/4- Miasta/Arsalten.md",
+        "wordCountStart": 1124,
+        "charCountStart": 8060,
+        "changes": [
+          {
+            "timeKey": "00:05",
+            "w": -2,
+            "c": -25
+          },
+          {
+            "timeKey": "11:05",
+            "w": 1,
+            "c": 20
+          },
+          {
+            "timeKey": "11:10",
+            "w": -10,
+            "c": -56
+          },
+          {
+            "timeKey": "11:40",
+            "w": -1,
+            "c": -101
+          },
+          {
+            "timeKey": "11:55",
+            "w": -250,
+            "c": -1661
+          }
+        ],
+        "id": 1061
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/2- Kraje/Nornhalm.md",
+        "wordCountStart": 538,
+        "charCountStart": 4444,
+        "changes": [
+          {
+            "timeKey": "11:10",
+            "w": -1,
+            "c": -5
+          }
+        ],
+        "id": 1062
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/7- Wydarzenia/Otwarcie Handlu Ludzko Elfickiego w Nornhalmie.md",
+        "wordCountStart": 414,
+        "charCountStart": 2819,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": 1,
+            "c": 20
+          }
+        ],
+        "id": 1063
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/4- Miasta/Berdusk.md",
+        "wordCountStart": 337,
+        "charCountStart": 2377,
+        "changes": [
+          {
+            "timeKey": "11:40",
+            "w": -1,
+            "c": -31
+          }
+        ],
+        "id": 1064
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/4- Miasta/Fabelfeld.md",
+        "wordCountStart": 840,
+        "charCountStart": 6045,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": -1,
+            "c": -5
+          },
+          {
+            "timeKey": "11:10",
+            "w": -10,
+            "c": -56
+          },
+          {
+            "timeKey": "11:15",
+            "w": -8,
+            "c": -82
+          },
+          {
+            "timeKey": "11:40",
+            "w": 1,
+            "c": 20
+          }
+        ],
+        "id": 1065
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/4- Miasta/Glamdusk.md",
+        "wordCountStart": 334,
+        "charCountStart": 2323,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": 1,
+            "c": 20
+          },
+          {
+            "timeKey": "11:40",
+            "w": 257,
+            "c": 1760
+          }
+        ],
+        "id": 1066
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/4- Miasta/Lichtfeld.md",
+        "wordCountStart": 79,
+        "charCountStart": 516,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": 1,
+            "c": 20
+          }
+        ],
+        "id": 1067
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/6- Religia/Droga Dwunastu.md",
+        "wordCountStart": 139,
+        "charCountStart": 1035,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": 1,
+            "c": 17
+          }
+        ],
+        "id": 1068
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/7- Wydarzenia/Przewrót Arkany.md",
+        "wordCountStart": 262,
+        "charCountStart": 1949,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": 1,
+            "c": 20
+          }
+        ],
+        "id": 1069
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/7- Wydarzenia/Rozpad ByrnGastu.md",
+        "wordCountStart": 2,
+        "charCountStart": 32,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": -2,
+            "c": -32
+          }
+        ],
+        "id": 1070
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/7- Wydarzenia/Wypalenie Osille.md",
+        "wordCountStart": 2,
+        "charCountStart": 30,
+        "changes": [
+          {
+            "timeKey": "11:05",
+            "w": -2,
+            "c": -30
+          }
+        ],
+        "id": 1071
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/7- Wydarzenia/Zapadnięcie Uswor.md",
+        "wordCountStart": 151,
+        "charCountStart": 1122,
+        "changes": [
+          {
+            "timeKey": "11:10",
+            "w": 1,
+            "c": 22
+          }
+        ],
+        "id": 1072
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/3- Kultury/Nornhalmian.md",
+        "wordCountStart": 279,
+        "charCountStart": 2002,
+        "changes": [
+          {
+            "timeKey": "11:10",
+            "w": -1,
+            "c": -6
+          }
+        ],
+        "id": 1073
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "90- Changelogs/1- Demo v0.0.1.md",
+        "wordCountStart": 82,
+        "charCountStart": 1524,
+        "changes": [],
+        "id": 1074
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "1- Strony Główne/1- Strona Główna Projektu.md",
+        "wordCountStart": 1135,
+        "charCountStart": 7835,
+        "changes": [],
+        "id": 1075
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "1- Strony Główne/2- Strona Główna Kompendium Świata.md",
+        "wordCountStart": 1134,
+        "charCountStart": 7872,
+        "changes": [
+          {
+            "timeKey": "11:10",
+            "w": -38,
+            "c": -421
+          }
+        ],
+        "id": 1076
+      },
+      {
+        "date": "2026-12-17",
+        "filePath": "2- Kompendium Świata/4- Miasta/Ferdok.md",
+        "wordCountStart": 302,
+        "charCountStart": 2235,
+        "changes": [],
+        "id": 1077
       }
     ],
-    "wholeVaultWordCount": 11552,
-    "wholeVaultCharCount": 84032
+    "wholeVaultWordCount": 26425,
+    "wholeVaultCharCount": 212896
   }
 }
